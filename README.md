@@ -81,3 +81,81 @@ Make sure you have installed:
 
 ```bash
 git clone https://github.com/PhuLe1010/my-website.git
+
+```
+
+### 2. Enter the Project Directory
+
+```bash
+cd my-website
+```
+
+### 3. Install Dependencies
+
+```bash
+npm install
+```
+
+### 4. Run the Development Server
+
+```bash
+npm run dev
+```
+
+Open http://localhost:3000 in your browser.
+
+**Windows PowerShell:** If `npm` is blocked by the execution policy, use:
+
+```powershell
+npm.cmd install
+npm.cmd run dev
+```
+
+### 5. Get Started
+
+1. Open the application in your browser.
+2. Create a new account.
+3. Log in to access your personal workspace.
+4. Start managing tasks, schedules, projects, and study activities.
+
+---
+
+## 📂 Project Structure
+
+| Directory | Description |
+|-----------|-------------|
+| `src/app` | Application pages and routes |
+| `src/components` | Reusable UI components |
+| `src/lib` | Application logic and utilities |
+| `public` | Static assets |
+
+---
+
+## 🎯 Project Goals
+
+Student OS is developed to explore modern web technologies and build a practical productivity platform for students.
+
+Through this project, I aim to strengthen my skills in:
+
+- Frontend and backend web development
+- Database integration
+- User interface design
+- Application architecture
+- Software development practices
+
+---
+
+## 👨‍💻 Author
+
+**Lê Phong Phú**
+
+Information Technology Student  
+University of Information Technology (UIT), VNU-HCM  
+Expected Graduation: 2027
+
+- [GitHub](https://github.com/PhuLe1010)
+- [LinkedIn](https://www.linkedin.com/in/ph%C3%BA-l%C3%AA-81b85b327/)
+
+---
+
+⭐ If you find this project interesting, feel free to explore the repository!
